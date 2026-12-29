@@ -2,7 +2,7 @@
 
 **A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction**
 
-*Under review — Statistical Analysis & Data Mining*
+*Under review — Journal of Sports Analytics*
 
 ---
 
@@ -107,7 +107,7 @@ If you use this code or methodology, please cite:
              Translation in Elite Football: A Comparative Model Zoo with
              Conformal Prediction},
   author  = {Shaikh, M. A.},
-  journal = {Journal of Quantitative Analysis in Sports},
+  journal = {Journal of Sports Analytics},
   year    = {2026},
   note    = {Under review}
 }
